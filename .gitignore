@@ -2,6 +2,11 @@
 
 # dependencies
 /node_modules
+/.yarn/cache
+/.yarn/unplugged
+/.yarn/build-state.yml
+/.yarn/install-state.gz
+/.pnp.*
 
 # next.js
 /.next/
@@ -25,3 +30,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
